@@ -120,7 +120,7 @@
         awg_s1: "{{ range(15, 150) | random }}"
         awg_s2: "{{ range(15, 150) | random }}"
         awg_s3: "{{ range(15, 150) | random }}"
-        awg_s4: "{{ range(15, 150) | random }}"
+        awg_s4: "{{ range(12, 16) | random }}"
 
     - name: Генерация диапазона H1
       set_fact:
