@@ -81,5 +81,6 @@ ansible-playbook 4-security-server.yml
 
 ## Изменения
 
+- 1.1.1 Убрал MTproxy-reanimation, так как лучше его установить отдельно. Уменьшил случайное число в S4 до 16.
 - 1.1 Переход с iptables на nftables. Так же добавлен [MTproxy-reanimation](https://github.com/Liafanx/MTproxy-reanimation)
 - 1.0 Выпуск
